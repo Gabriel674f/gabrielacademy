@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos - Gabriel Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header/Navegação -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="logo">
+                        <h1>Gabriel Academy</h1>
+                    </div>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html" class="active">Cursos</a></li>
+                        <li><a href="downloads.html">Downloads</a></li>
+                        <li><a href="index.html#about">Sobre</a></li>
+                        <li><a href="index.html#contact">Contato</a></li>
+                        <li><a href="GUIA.html" style="font-size: 0.85rem; color: #f59e0b;">📖 Guia</a></li>
+                        <li><a href="admin.html" style="font-size: 0.85rem; color: #a855f7;">👨‍💼 Admin</a></li>
+                        <li><a href="cart.html" class="cart-link">🛒 Carrinho</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Courses Section -->
+    <section class="courses-section">
+        <div class="container">
+            <h2>Catálogo de Cursos</h2>
+            
+            <!-- Filters -->
+            <div class="courses-filter">
+                <div class="filter-group">
+                    <label for="categoryFilter">Categoria:</label>
+                    <select id="categoryFilter">
+                        <option value="">Todas as Categorias</option>
+                        <option value="programacao">Programação</option>
+                        <option value="design">Design</option>
+                        <option value="negocio">Negócios</option>
+                        <option value="marketing">Marketing</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="priceFilter">Preço Máximo:</label>
+                    <input type="range" id="priceFilter" min="0" max="500" value="500">
+                    <span id="priceValue">R$ 500</span>
+                </div>
+                <div class="filter-group">
+                    <label for="searchFilter">Buscar:</label>
+                    <input type="text" id="searchFilter" placeholder="Digite o nome do curso...">
+                </div>
+            </div>
+
+            <!-- Courses Grid -->
+            <div class="courses-grid" id="coursesGrid">
+                <!-- Os cursos serão carregados aqui via JavaScript -->
+            </div>
+
+            <!-- No Results -->
+            <div id="noResults" class="no-results" style="display: none;">
+                <p>Nenhum curso encontrado com esses critérios.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Gabriel Academy</h4>
+                    <p>Plataforma de educação online com os melhores cursos</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Cursos</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Email: bielzindo033@gmail.com</p>
+                    <p>WhatsApp: (11) 94587-62241</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gabriel Academy. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+[build]
+  publish = "."
+
+[context.production.environment]
+  NODE_VERSION = "18"
+
+[build.environment]
+  # Se quiser, adicione variáveis de ambiente aqui para integração com serviços
+
+[functions]
+  directory = "netlify/functions"

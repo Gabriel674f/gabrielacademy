@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho de Compras - Gabriel Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header/Navegação -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="logo">
+                        <h1>Gabriel Academy</h1>
+                    </div>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Cursos</a></li>
+                        <li><a href="downloads.html">Downloads</a></li>
+                        <li><a href="index.html#about">Sobre</a></li>
+                        <li><a href="index.html#contact">Contato</a></li>
+                        <li><a href="GUIA.html" style="font-size: 0.85rem; color: #f59e0b;">📖 Guia</a></li>
+                        <li><a href="admin.html" style="font-size: 0.85rem; color: #a855f7;">👨‍💼 Admin</a></li>
+                        <li><a href="cart.html" class="cart-link active">🛒 Carrinho</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <h2>Carrinho de Compras</h2>
+            
+            <div class="cart-content">
+                <!-- Left Side - Cart Items -->
+                <div class="cart-items">
+                    <div id="cartItemsContainer">
+                        <!-- Os itens do carrinho serão carregados aqui via JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Right Side - Cart Summary -->
+                <aside class="cart-summary">
+                    <h3>Resumo do Pedido</h3>
+                    <div class="summary-item">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">R$ 0,00</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Desconto:</span>
+                        <span id="discount">R$ 0,00</span>
+                    </div>
+                    <div class="summary-item discount-code">
+                        <input type="text" id="discountCode" placeholder="Código de desconto">
+                        <button onclick="applyDiscount()" class="btn btn-secondary">Aplicar</button>
+                    </div>
+                    <hr>
+                    <div class="summary-total">
+                        <span>Total:</span>
+                        <span id="total">R$ 0,00</span>
+                    </div>
+                    <button id="checkoutBtn" class="btn btn-primary btn-full" onclick="goToCheckout()">Finalizar Compra</button>
+                    <a href="courses.html" class="btn btn-secondary btn-full">Continuar Comprando</a>
+                </aside>
+            </div>
+
+            <!-- Empty Cart Message -->
+            <div id="emptyCartMessage" class="empty-cart" style="display: none;">
+                <h3>Seu carrinho está vazio</h3>
+                <p>Explore nossos cursos e comece a aprender</p>
+                <a href="courses.html" class="btn btn-primary">Ver Cursos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Gabriel Academy</h4>
+                    <p>Plataforma de educação online com os melhores cursos</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Cursos</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Email: bielzindo033@gmail.com</p>
+                    <p>WhatsApp: (11) 94587-62241</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gabriel Academy. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

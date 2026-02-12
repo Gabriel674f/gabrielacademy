@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Instalação - Gabriel Academy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        h2 { 
+            font-size: 1.8rem; 
+            color: #6366f1; 
+            margin: 2rem 0 1rem;
+            border-bottom: 2px solid #6366f1;
+            padding-bottom: 0.5rem;
+        }
+        h3 { 
+            font-size: 1.3rem; 
+            color: #1f2937;
+            margin: 1.5rem 0 0.5rem;
+        }
+        p { margin-bottom: 1rem; }
+        
+        .section {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .step {
+            background: #f3f4f6;
+            padding: 1.5rem;
+            border-left: 4px solid #6366f1;
+            margin-bottom: 1rem;
+            border-radius: 5px;
+        }
+
+        .code-block {
+            background: #1f2937;
+            color: #e5e7eb;
+            padding: 1rem;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        li { margin-bottom: 0.5rem; }
+
+        .success-box {
+            background: #d1fae5;
+            border-left: 4px solid #10b981;
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+        }
+
+        .warning-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+        }
+
+        .info-box {
+            background: #dbeafe;
+            border-left: 4px solid #3b82f6;
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+        }
+
+        button {
+            background: #6366f1;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+        button:hover { background: #4f46e5; }
+
+        .toc {
+            background: #f3f4f6;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+        .toc h3 { margin-top: 0; }
+        .toc a {
+            display: block;
+            color: #6366f1;
+            text-decoration: none;
+            margin: 0.5rem 0;
+        }
+        .toc a:hover { text-decoration: underline; }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #6b7280;
+            border-top: 1px solid #e5e7eb;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Guia de Instalação - Gabriel Academy</h1>
+            <p>Tudo que você precisa saber para começar a vender cursos online</p>
+        </header>
+
+        <div class="toc">
+            <h3>📑 Sumário</h3>
+            <a href="#instalacao">✨ Instalação Rápida</a>
+            <a href="#estrutura">📁 Estrutura do Projeto</a>
+            <a href="#customizacao">🎨 Customização</a>
+            <a href="#mercadopago">💳 Integrar MercadoPago</a>
+            <a href="#deploy">🚀 Deploy (Colocar Online)</a>
+            <a href="#duvidas">❓ Dúvidas Frequentes</a>
+        </div>
+
+        <!-- INSTALAÇÃO -->
+        <div class="section" id="instalacao">
+            <h2>✨ Instalação Rápida</h2>
+            
+            <h3>Opção 1: Abrir No Navegador (Mais Fácil)</h3>
+            <div class="step">
+                <ol>
+                    <li>Localize a pasta <strong>site-vendas-cursos</strong></li>
+                    <li>Dê duplo clique em <strong>index.html</strong></li>
+                    <li>Seu navegador padrão abrirá o site</li>
+                    <li>Pronto! Você pode explorar todas as páginas</li>
+                </ol>
+            </div>
+
+            <h3>Opção 2: Usar Live Server (Recomendado para Desenvolvimento)</h3>
+            <div class="step">
+                <ol>
+                    <li>Abra VS Code</li>
+                    <li>Abra a pasta <strong>site-vendas-cursos</strong></li>
+                    <li>Instale a extensão <strong>Live Server</strong> (Ritwick Dey)</li>
+                    <li>Clique com botão direito em <strong>index.html</strong></li>
+                    <li>Selecione <strong>"Open with Live Server"</strong></li>
+                    <li>Seu site abrirá com auto-reload (atualiza sozinho)</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- ESTRUTURA -->
+        <div class="section" id="estrutura">
+            <h2>📁 Estrutura do Projeto</h2>
+            
+            <p>Entenda a função de cada arquivo:</p>
+
+            <h3>Páginas HTML</h3>
+            <ul>
+                <li><strong>index.html</strong> - Página inicial (homepage)</li>
+                <li><strong>courses.html</strong> - Catálogo de todos os cursos</li>
+                <li><strong>course-detail.html</strong> - Detalhe de um curso específico</li>
+                <li><strong>cart.html</strong> - Carrinho de compras</li>
+                <li><strong>checkout.html</strong> - Página de pagamento</li>
+                <li><strong>admin.html</strong> - Painel administrativo (dashboard)</li>
+            </ul>
+
+            <h3>Arquivos CSS (Design)</h3>
+            <ul>
+                <li><strong>css/styles.css</strong> - Todos os estilos e layout</li>
+            </ul>
+
+            <h3>Arquivos JavaScript (Funcionalidades)</h3>
+            <ul>
+                <li><strong>js/main.js</strong> - Lógica dos cursos e filtros</li>
+                <li><strong>js/cart.js</strong> - Lógica do carrinho de compras</li>
+                <li><strong>js/checkout.js</strong> - Lógica do checkout e pagamentos</li>
+                <li><strong>js/admin.js</strong> - Dashboard administrativo</li>
+            </ul>
+
+            <h3>Arquivos de Configuração</h3>
+            <ul>
+                <li><strong>config.js</strong> - Configurações do site</li>
+                <li><strong>README.md</strong> - Documentação completa</li>
+            </ul>
+        </div>
+
+        <!-- CUSTOMIZAÇÃO -->
+        <div class="section" id="customizacao">
+            <h2>🎨 Customização</h2>
+
+            <h3>1. Mudar Nome do Site</h3>
+            <div class="step">
+                <p>Abra qualquer arquivo <strong>.html</strong> e procure por:</p>
+                <div class="code-block">&lt;h1&gt;Gabriel Academy&lt;/h1&gt;</div>
+                <p>Troque para:</p>
+                <div class="code-block">&lt;h1&gt;Seu Nome Aqui&lt;/h1&gt;</div>
+            </div>
+
+            <h3>2. Mudar Cores</h3>
+            <div class="step">
+                <p>Abra <strong>css/styles.css</strong> e procure por:</p>
+                <div class="code-block">#6366f1  /* Cor roxo (principal) */</div>
+                <p>Escolha uma cor nova:</p>
+                <ul>
+                    <li><strong>#FF6B35</strong> - Laranja vibrante</li>
+                    <li><strong>#00A86B</strong> - Verde</li>
+                    <li><strong>#0066FF</strong> - Azul</li>
+                    <li><strong>#FF1493</strong> - Rosa</li>
+                    <li><strong>#FFD700</strong> - Ouro</li>
+                </ul>
+            </div>
+
+            <h3>3. Adicionar Seus Cursos</h3>
+            <div class="step">
+                <p>Abra <strong>js/main.js</strong> e procure por <strong>const courses = [</strong></p>
+                <p>Você verá 8 cursos de exemplo. Modifique ou adicione seus próprios:</p>
+                <div class="code-block">
+{
+    id: 9,
+    title: 'Seu Curso',
+    instructor: 'Seu Nome',
+    category: 'programacao',
+    description: 'Descrição curta',
+    fullDescription: 'Descrição longa',
+    price: 99.90,
+    originalPrice: 149.90,
+    rating: 4.9,
+    reviews: 100,
+    emoji: '📚',
+    students: 1000,
+    duration: '10 horas',
+    level: 'Iniciante',
+    syllabus: ['Modulo 1', 'Modulo 2', ...]
+}
+                </div>
+            </div>
+
+            <h3>4. Mudar Telephones/Email</h3>
+            <div class="step">
+                <p>Abra <strong>config.js</strong> e altere:</p>
+                <div class="code-block">
+email: "seu-email@exemplo.com",
+phone: "(21) 98888-7777"
+                </div>
+            </div>
+
+            <h3>5. Mudar Cupons de Desconto</h3>
+            <div class="step">
+                <p>Abra <strong>config.js</strong> e procure por <strong>discountCodes</strong>:</p>
+                <p>Modifique os códigos e percentuais conforme deseje:</p>
+                <div class="code-block">
+"MEU_CUPOM": 0.25,  // 25% de desconto
+"BLACK": 0.50       // 50% de desconto
+                </div>
+            </div>
+        </div>
+
+        <!-- MERCADO PAGO -->
+        <div class="section" id="mercadopago">
+            <h2>💳 Integrar MercadoPago</h2>
+
+            <div class="warning-box">
+                <strong>⚠️ Importante:</strong> MercadoPago requer ser maior de 18 anos. Se você é menor, peça para um responsável criar a conta.
+            </div>
+
+            <h3>Passo 1: Criar Conta</h3>
+            <div class="step">
+                <ol>
+                    <li>Acesse: <strong>https://www.mercadopago.com.br</strong></li>
+                    <li>Clique em "Criar conta"</li>
+                    <li>Preencha com email, senha e dados pessoais</li>
+                    <li>Verifique seu email</li>
+                    <li>Complete o cadastro de vendedor</li>
+                </ol>
+            </div>
+
+            <h3>Passo 2: Obter Credenciais</h3>
+            <div class="step">
+                <ol>
+                    <li>Faça login no MercadoPago</li>
+                    <li>Clique no seu avatar (canto superior direito)</li>
+                    <li>Selecione "Configurações"</li>
+                    <li>Procure por "Credenciais"</li>
+                    <li>Ou acesse direto: <strong>https://www.mercadopago.com.br/settings/account/credentials</strong></li>
+                    <li>Copie sua <strong>Public Key</strong></li>
+                </ol>
+            </div>
+
+            <h3>Passo 3: Adicionar no Site</h3>
+            <div class="step">
+                <ol>
+                    <li>Abra <strong>js/checkout.js</strong></li>
+                    <li>Procure pela linha: <strong>const MP_PUBLIC_KEY = 'SEU_PUBLIC_KEY_AQUI';</strong></li>
+                    <li>Substitua por sua chave: <strong>const MP_PUBLIC_KEY = 'pub_xxxxx...';</strong></li>
+                    <li>Salve o arquivo</li>
+                    <li>Pronto! Pagamentos estão ativados</li>
+                </ol>
+            </div>
+
+            <div class="success-box">
+                <strong>✅ Dica:</strong> Para testes, use CHAVES DE TESTE (começam com TEST_pub_...). Para produção, use chaves reais.
+            </div>
+        </div>
+
+        <!-- DEPLOY -->
+        <div class="section" id="deploy">
+            <h2>🚀 Deploy (Colocar Online)</h2>
+
+            <h3>Opção 1: Netlify (Recomendado - Grátis)</h3>
+            <div class="step">
+                <ol>
+                    <li>Acesse: <strong>https://app.netlify.com</strong></li>
+                    <li>Clique em "Sign up" (ou faça login)</li>
+                    <li>Selecione "New site from Git"</li>
+                    <li>Conecte seu GitHub e escolha o repositório</li>
+                    <li>Clique em "Deploy"</li>
+                    <li>Seu site estará em: <strong>seu-site.netlify.app</strong></li>
+                </ol>
+            </div>
+
+            <h3>Opção 2: Vercel (Também Grátis)</h3>
+            <div class="step">
+                <ol>
+                    <li>Acesse: <strong>https://vercel.com</strong></li>
+                    <li>Clique em "Sign Up"</li>
+                    <li>Conecte seu GitHub</li>
+                    <li>Importe o repositório</li>
+                    <li>Deploy automático!</li>
+                </ol>
+            </div>
+
+            <h3>Opção 3: Upload Manual</h3>
+            <div class="step">
+                <ol>
+                    <li>Se você tem um <strong>FTP</strong> (na sua hospedagem)</li>
+                    <li>Use WinSCP ou FileZilla</li>
+                    <li>Faça upload de TODOS os arquivos</li>
+                    <li>Pronto! Seu site estará online</li>
+                </ol>
+            </div>
+
+            <div class="info-box">
+                <strong>💡 Dica:</strong> Use Netlify ou Vercel. É grátis, fácil e profissional!
+            </div>
+        </div>
+
+        <!-- DÚVIDAS -->
+        <div class="section" id="duvidas">
+            <h2>❓ Dúvidas Frequentes</h2>
+
+            <h3>P: Como faço para vender este site?</h3>
+            <p><strong>R:</strong> Você pode vender o código no Gumroad, Envato ou até em marketplaces como Mercado Livre. Configure bem, crie um arquivo .zip e comece a vender!</p>
+
+            <h3>P: Preciso saber programar para usar?</h3>
+            <p><strong>R:</strong> Não! O site já vem pronto. Você só precisa mudar nomes, cores e adicionar seus cursos (tudo no HTML/JavaScript).</p>
+
+            <h3>P: Posso hospedar em qualquer lugar?</h3>
+            <p><strong>R:</strong> Sim! É 100% HTML, CSS e JavaScript. Funciona em qualquer hospedagem (até grátis).</p>
+
+            <h3>P: Quanto custa para colocar online?</h3>
+            <p><strong>R:</strong> Netlify e Vercel são GRÁTIS. Se quiser domínio próprio (seu-site.com), custa a partir de R$ 20/ano.</p>
+
+            <h3>P: Como recebo o dinheiro do MercadoPago?</h3>
+            <p><strong>R:</strong> MercadoPago transfere automaticamente para sua conta bancária. Você configura tudo nas configurações.</p>
+
+            <h3>P: Posso adicionar mais funcionalidades?</h3>
+            <p><strong>R:</strong> Sim! O código está bem organizado. Ou contrate um desenvolvedor para customizar.</p>
+
+            <h3>P: O carrinho salva os dados?</h3>
+            <p><strong>R:</strong> Sim! Usa LocalStorage do navegador. Se o usuário fechar e abrir novamente, o carrinho permanece.</p>
+
+            <h3>P: Posso editar o design/cores?</h3>
+            <p><strong>R:</strong> Sim! Tudo está em css/styles.css e é fácil de alterar. Procure por cores (#6366f1) e mude.</p>
+        </div>
+
+        <footer>
+            <p>Desenvolvido com ❤️ para você começar a vender cursos online</p>
+            <p>Qualquer dúvida, consulte o README.md incluído no projeto</p>
+            <button onclick="window.location.href='index.html'">← Voltar ao Site</button>
+        </footer>
+    </div>
+</body>
+</html>

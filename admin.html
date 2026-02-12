@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Gabriel Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .admin-container {
+            max-width: 100%;
+        }
+        .admin-header {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+            color: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        .admin-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        .admin-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .admin-card h3 {
+            margin-top: 0;
+            color: #1f2937;
+        }
+        .admin-card .number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #6366f1;
+            margin: 1rem 0;
+        }
+        .admin-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .admin-section h2 {
+            color: #1f2937;
+            border-bottom: 2px solid #6366f1;
+            padding-bottom: 1rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+        table th,
+        table td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        table th {
+            background: #f3f4f6;
+            font-weight: 600;
+            color: #1f2937;
+        }
+        .status-badge {
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        .status-pending {
+            background: #fef3c7;
+            color: #92400e;
+        }
+        .status-approved {
+            background: #d1fae5;
+            color: #065f46;
+        }
+        .btn-small {
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header/Navegação -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="logo">
+                        <h1>Gabriel Academy Admin</h1>
+                    </div>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">← Voltar ao Site</a></li>
+                        <li><a href="downloads.html">Downloads</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Admin Content -->
+    <section class="admin-container">
+        <div class="admin-header">
+            <div class="container">
+                <h2>Painel de Administração</h2>
+                <p>Gerencie vendas e cursos da sua plataforma</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Stats -->
+            <div class="admin-grid">
+                <div class="admin-card">
+                    <h3>📚 Total de Cursos</h3>
+                    <div class="number" id="totalCourses">8</div>
+                    <p style="color: #6b7280; margin: 0;">Cursos ativos na plataforma</p>
+                </div>
+                <div class="admin-card">
+                    <h3>🛍️ Vendas</h3>
+                    <div class="number" id="totalSales">0</div>
+                    <p style="color: #6b7280; margin: 0;">Total de compras realizadas</p>
+                </div>
+                <div class="admin-card">
+                    <h3>💰 Receita</h3>
+                    <div class="number" id="totalRevenue">R$ 0</div>
+                    <p style="color: #6b7280; margin: 0;">Valor total arrecadado</p>
+                </div>
+                <div class="admin-card">
+                    <h3>👥 Clientes</h3>
+                    <div class="number" id="totalCustomers">0</div>
+                    <p style="color: #6b7280; margin: 0;">Clientes únicos</p>
+                </div>
+            </div>
+
+            <!-- Orders Section -->
+            <div class="admin-section">
+                <h2>📋 Últimos Pedidos</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Cliente</th>
+                            <th>Valor</th>
+                            <th>Status</th>
+                            <th>Data</th>
+                        </tr>
+                    </thead>
+                    <tbody id="ordersTable">
+                        <tr>
+                            <td colspan="5" style="text-align: center; color: #9ca3af;">
+                                Nenhum pedido ainda. Comece a vender!
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Courses Section -->
+            <div class="admin-section">
+                <h2>🎓 Seus Cursos</h2>
+                <div id="coursesList" style="display: grid; gap: 1rem;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gabriel Academy. Painel Administrativo.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

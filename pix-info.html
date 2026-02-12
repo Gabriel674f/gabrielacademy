@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informações do PIX - Gabriel Academy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #1f2937;
+            text-align: center;
+            margin-bottom: 0.5rem;
+            font-size: 2rem;
+        }
+        .subtitle {
+            text-align: center;
+            color: #6b7280;
+            margin-bottom: 2rem;
+        }
+        .pix-box {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+            border-radius: 15px;
+            padding: 2rem;
+            color: white;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .pix-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+        }
+        .pix-key {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 1.5rem;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            font-size: 1.1rem;
+            font-weight: 600;
+            word-break: break-all;
+            border: 2px dashed rgba(255, 255, 255, 0.5);
+            margin-bottom: 1rem;
+        }
+        .copy-btn {
+            background: white;
+            color: #6366f1;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+        .copy-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .copy-btn.copied {
+            background: #10b981;
+            color: white;
+        }
+        .info-section {
+            background: #f9fafb;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+        }
+        .info-section h3 {
+            color: #1f2937;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .info-section ul {
+            list-style: none;
+            margin-left: 0;
+        }
+        .info-section li {
+            padding: 0.5rem 0;
+            color: #6b7280;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+        }
+        .info-section li:before {
+            content: "✓";
+            color: #10b981;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        .warning-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 1rem;
+            border-radius: 8px;
+            color: #92400e;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+        .success-box {
+            background: #d1fae5;
+            border-left: 4px solid #10b981;
+            padding: 1rem;
+            border-radius: 8px;
+            color: #065f46;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+        .button-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .btn {
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .btn-primary {
+            background: #6366f1;
+            color: white;
+        }
+        .btn-primary:hover {
+            background: #4f46e5;
+        }
+        .btn-secondary {
+            background: #e5e7eb;
+            color: #333;
+        }
+        .btn-secondary:hover {
+            background: #d1d5db;
+        }
+        .timestamp {
+            text-align: center;
+            color: #9ca3af;
+            font-size: 0.85rem;
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #e5e7eb;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💰 Dados para Pagamento</h1>
+        <p class="subtitle">Use as informações abaixo para enviar seu PIX</p>
+
+        <!-- PIX Box -->
+        <div class="pix-box">
+            <p class="pix-label">🔑 Chave PIX (Email)</p>
+            <div class="pix-key" id="pixKey">bielzindo033@gmail.com</div>
+            <button class="copy-btn" onclick="copyToClipboard()">📋 Copiar Chave PIX</button>
+        </div>
+
+        <!-- Como Pagar -->
+        <div class="info-section">
+            <h3>📱 Como Pagar</h3>
+            <ul>
+                <li>Abra seu banco ou app de pagamento</li>
+                <li>Procure por "PIX" ou "Transferência"</li>
+                <li>Cole a chave acima OU digite manualmente</li>
+                <li>Insira o valor da compra</li>
+                <li>Confirme a transferência</li>
+                <li>Pronto! Será instantâneo (até 30 seg)</li>
+            </ul>
+        </div>
+
+        <!-- Características -->
+        <div class="success-box">
+            ✅ <strong>PIX é instantâneo:</strong> O pagamento é confirmado em segundos. Após confirmação, seus cursos estarão disponíveis imediatamente.
+        </div>
+
+        <!-- Dúvidas -->
+        <div class="info-section">
+            <h3>❓ Dúvidas Frequentes</h3>
+            <ul>
+                <li><strong>Quanto tempo leva?</strong> Até 30 segundos</li>
+                <li><strong>Precisa de banco?</strong> Não, qualquer app de pagamento</li>
+                <li><strong>Tem taxa?</strong> Não! PIX é gratuito</li>
+                <li><strong>Recebi confirmação?</strong> Você receberá email com seu acesso</li>
+            </ul>
+        </div>
+
+        <!-- Contato -->
+        <div class="info-section">
+            <h3>📞 Contato</h3>
+            <ul>
+                <li>Email: <strong>bielzindo033@gmail.com</strong></li>
+                <li>WhatsApp: <strong><a href="https://wa.me/55119458762241" target="_blank">(11) 94587-62241</a></strong></li>
+            </ul>
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-group">
+            <a href="index.html" class="btn btn-secondary">← Voltar</a>
+            <a href="cart.html" class="btn btn-primary">→ Mais Cursos</a>
+        </div>
+
+        <div class="timestamp">
+            Gerado em: <span id="timestamp"></span>
+        </div>
+    </div>
+
+    <script>
+        // Mostrar timestamp
+        function updateTimestamp() {
+            const now = new Date();
+            const formatted = now.toLocaleString('pt-BR');
+            document.getElementById('timestamp').textContent = formatted;
+        }
+
+        function copyToClipboard() {
+            const pixKey = document.getElementById('pixKey').textContent;
+            navigator.clipboard.writeText(pixKey).then(() => {
+                const btn = event.target;
+                const originalText = btn.textContent;
+                btn.textContent = '✅ Copiado!';
+                btn.classList.add('copied');
+                
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                    btn.classList.remove('copied');
+                }, 2000);
+            });
+        }
+
+        updateTimestamp();
+    </script>
+</body>
+</html>

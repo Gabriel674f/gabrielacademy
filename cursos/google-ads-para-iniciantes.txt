@@ -1,0 +1,327 @@
+# 📱 Google Ads Para Iniciantes
+## Fórmula Para Ganhar Sua Primeira Venda Paga
+
+---
+
+## MÓDULO 1: FUNDAMENTOS
+
+### Aula 1.1: O Que é Google Ads?
+
+Google Ads é a máquina de vendas mais poderosa do mundo.
+
+**Quando alguém busca "como ganhar dinheiro online..."**
+```
+┌─────────────────────────┐
+│ Ads de concorrentes     │ ← Paga para aparecer
+│ (primeiros 3 resultados)│
+├─────────────────────────┤
+│ Resultados orgânicos    │
+│ (não paga)              │
+└─────────────────────────┘
+```
+
+**Você quer estar ali pagando!**
+
+**Por que funciona:**
+- Pessoa buscando = 100% interessada
+- Você mostra oferta certa na hora certa
+- Paga apenas por clique
+
+### Aula 1.2: Quanto Custa?
+
+**Modelo: Você paga por clique (CPC)**
+
+Exemplo:
+- CPC médio: R$2-5
+- 100 cliques = R$200-500
+- 5 vendas em 100 cliques = R$500 lucro (se vender por R$200)
+
+**Budget inicial: R$20-50/semana**
+
+---
+
+## MÓDULO 2: CONFIGURAÇÃO INICIAL
+
+### Aula 2.1: Criando Conta e Primeira Campanha
+
+**Passo 1: Criar conta**
+```
+1. Acesse: google.com/ads
+2. Clique "Iniciar agora"
+3. Adicione seu negócio
+4. Escolha objetivo: "Mais conversões" ou "Mais tráfego"
+```
+
+**Passo 2: Pagamento**
+- Adicione cartão de crédito
+- Google coloca limite de spending
+
+**Passo 3: Criar primeira campanha**
+- Tipo: "Search" (anúncios em resultados de busca)
+- Orçamento: R$20/dia
+- Localização: Brasil
+
+### Aula 2.2: Entendendo Os Termos
+
+| Termo | Significa |
+|-------|-----------|
+| CPC | Custo Por Clique (R$2) |
+| CTR | Taxa de Cliques (5%) |
+| CPA | Custo Por Ação (venda) |
+| QS | Quality Score (0-10) |
+| ROAS | Retorno (100 reais investidos = 300 reais ganhos) |
+
+---
+
+## MÓDULO 3: PALAVRAS-CHAVE VENCEDORAS
+
+### Aula 3.1: Escolhendo Palavras-Chave
+
+**Tipo 1: Cabeça (Alto tráfego, alto custo)**
+```
+"como ganhar dinheiro"
+- Muitos cliques
+- Muito caro
+- Não recomendo para iniciante
+```
+
+**Tipo 2: Cauda (Perfeito para começar)**
+```
+"como ganhar dinheiro vendendo cursos online em 20 dias"
+- Menos cliques
+- Mais barato
+- Quem busca = MUITO interessado
+```
+
+### Aula 3.2: Pesquisa de Palavras-Chave (GRÁTIS)
+
+**Usar Google Keyword Planner:**
+1. Acesse: ads.google.com/intl/pt-BR/aw/keywordplanner/
+2. "Discover new keywords"
+3. Digite: "como ganhar dinheiro"
+4. Ver: volume de buscas, CPC, competição
+
+**Dica de Ouro:**
+Busque termos com:
+- Volume: 100-1000 buscas/mês
+- Custo: Até R$5
+- Competição: Baixa-Média
+
+**Melhores palavras para começar:**
+- "curso [seu-tema]"
+- "como [sua-solução]"
+- "[problema] + online"
+
+---
+
+## MÓDULO 4: CRIANDO ANÚNCIO VENCEDOR
+
+### Aula 4.1: Estrutura Do Anúncio
+
+```
+┌─────────────────────────────────────┐
+│ Ganhe Seu Primeiro R$500 Em 20 Dias │← HEADLINE 1
+│ Sistema Pronto Para Começar Agora   │← HEADLINE 2
+│ www.seu-site.com.br                 │← URL
+│                                     │
+│ Aprenda o sistema exato que           │
+│ geramos R$500k online. Método         │← DESCRIÇÃO
+│ comprovado, passo a passo. Comece    │
+│ hoje mesmo.                          │
+└─────────────────────────────────────┘
+```
+
+### Aula 4.2: Fórmula Headlines Que Funcionam
+
+**Headline 1 (35 chars):**
+- Resultado específico: "Ganhe R$500 Em 20 Dias"
+- Ou problema: "Cansado de Chefes?"
+
+**Headline 2 (35 chars):**
+- Benefício: "Método 100% Online"
+- Ou prova: "1000+ Alunos Bem-sucedidos"
+
+**Descrição (90 chars):**
+- Problema → Solução → Prova → CTA
+- "Cansado de não vender? Sistema pronto que gera R$500. Aprenda passo a passo. Comece hoje."
+
+### Aula 4.3: Extensões de Anúncio (Aumentam CTR)
+
+**Adicione extensões:**
+- Chamadas (botão de WhatsApp)
+- Links adicionais ("Ver cursos", "Depoimentos")
+- Localização (se tiver endereço)
+- Promoção ("50% de desconto")
+
+---
+
+## MÓDULO 5: PÁGINA DE DESTINO (LANDING PAGE)
+
+### Aula 5.1: Por que Importa?
+
+Anúncio clica → Leva para página
+
+Página ruim = pessoas saem
+Página boa = pessoas compram
+
+**CTR do anúncio:** 5% (100 cliques = 5 conversões)
+**Taxa de conversão da página:** 10% (5 conversões = 0.5 vendas = PÉSSIMO)
+
+Vs
+
+**Taxa de conversão da página:** 50% (5 conversões = 2.5 vendas = ÓTIMO)
+
+### Aula 5.2: Elementos Essenciais da Landing Page
+
+```
+1. HEADLINE (impactante)
+   "Ganhe Sua Primeira Renda Online em 20 Dias"
+
+2. PROBLEMA (validação)
+   "87% dos iniciantes gastam R$1000+ sem ganhar nada..."
+
+3. PROVA (credibilidade)
+   ✓ 1000+ Alunos
+   ✓ R$500k gerados
+   ✓ 4.8/5 ⭐
+
+4. OFERTA (clareza)
+   Preço: R$127
+   O que inclui:
+   ├─ 20 vídeoaulas
+   ├─ Templates prontos
+   ├─ Grupo no WhatsApp
+   └─ Garantia 7 dias
+
+5. CTA (botão gigante)
+   "QUERO COMEÇAR AGORA"
+```
+
+### Aula 5.3: Teste A/B
+
+**Versão A:**
+- Headline: "Ganhe Dinheiro"
+- CTA: "Comprar"
+
+**Versão B:**
+- Headline: "Sua Primeira Venda Sem Investimento"
+- CTA: "Receber Acesso"
+
+Rode ambas 1 semana = veja qual converte mais
+
+---
+
+## MÓDULO 6: BUDGET & OTIMIZAÇÃO
+
+### Aula 6.1: Como Estruturar Seu Budget
+
+**Semana 1: Teste (R$20/semana)**
+```
+Segunda → Sexta: Gaste R$20
+Sábado-Domingo: Pausa
+└─ Veja o que funciona
+```
+
+**Semana 2-4: Agora você sabe**
+```
+Copie os anúncios/palavras que funcionaram
+Aumente budget: R$50-100/semana
+```
+
+**Mês 2+: Escalando**
+```
+Se lucrativo: aumente budget
+Se não: teste outras palavras
+```
+
+### Aula 6.2: Sinais de Que Está Funcionando
+
+| Métrica | Ruim | Médio | Ótimo |
+|---------|------|-------|-------|
+| CTR | <1% | 1-3% | >3% |
+| CPC | >R$10 | R$3-10 | <R$3 |
+| ROAS | <100% | 100-200% | >300% |
+
+**ROAS Explicado:**
+- Gastar R$100 = Ganhar R$300 = ROAS 300%
+
+---
+
+## MÓDULO 7: ERROS QUE CUSTAM CARO
+
+### Aula 7.1: Os 5 Maiores Erros de Iniciantes
+
+**Erro 1: Palavras muito genéricas**
+- ❌ "marketing"
+- ✅ "curso marketing para iniciantes"
+
+**Erro 2: Landing page genérica**
+- ❌ Leva para página inicial
+- ✅ Leva para página específica do curso
+
+**Erro 3: Não rastrear vendas**
+- ❌ "Ah, acho que funcionou"
+- ✅ "Trackear com pixel de conversão"
+
+**Erro 4: Dar up muito rápido**
+- ❌ "Gastei R$200, achei caro, parei"
+- ✅ "R$200 teste, R$300 lucro, continuei"
+
+**Erro 5: Não fazer teste A/B**
+- ❌ Rodar 1 anúncio para sempre
+- ✅ Testar 3 versões, manter a melhor
+
+---
+
+## MÓDULO 8: CHECKLIST PRÁTICO
+
+### Aula 8.1: Antes de Lançar Primeira Campanha
+
+- [ ] Conta Google Ads criada
+- [ ] Cartão de crédito adicionado
+- [ ] 5 palavras-chave escolhidas
+- [ ] 3 variações de anúncio criadas
+- [ ] Landing page testada no celular
+- [ ] Pixel de conversão instalado
+- [ ] Budget definido (R$20/semana)
+
+### Aula 8.2: Monitorando (Diário)
+
+**Primeira semana:**
+- [ ] Estou recebendo cliques?
+- [ ] CPC está razoável?
+- [ ] Pessoas chegam na página?
+
+**Segunda semana:**
+- [ ] Recebi alguma conversão?
+- [ ] Quanto gastei vs. ganhei?
+- [ ] Qual anúncio é o melhor?
+
+---
+
+## TEMPLATE: ANÁLISE SEMANAL
+
+```
+SEMANA DE ___/___
+
+Investimento: R$___
+Cliques: ___
+CPC: R$___
+Conversões: ___
+Lucro: R$___
+ROAS: ___%
+
+Qual anúncio funcionou melhor?
+├─ Anúncio 1: ___ cliques
+├─ Anúncio 2: ___ cliques
+└─ Anúncio 3: ___ cliques
+
+Próximas ações:
+1. _____________
+2. _____________
+3. _____________
+```
+
+---
+
+**Sucesso! Você agora sabe como usar Google Ads!** 🎯

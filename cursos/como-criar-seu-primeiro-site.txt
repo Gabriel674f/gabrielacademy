@@ -1,0 +1,343 @@
+# 🌐 Como Criar Seu Primeiro Site
+## Guia Prático Para Iniciantes
+
+---
+
+## MÓDULO 1: FUNDAMENTOS
+
+### Aula 1.1: O Que É Um Site?
+
+Um site é sua presença online profissional. Funciona 24/7 vendendo/comunicando.
+
+**Tipos de sites:**
+- **Blog** (compartilhar conhecimento)
+- **Portfólio** (mostrar trabalhos)
+- **E-commerce** (vender produtos)
+- **Negócio Local** (informações + contato)
+- **Plataforma de Cursos** (vender cursos)
+
+### Aula 1.2: Você Precisa Saber Programar?
+
+**NÃO!**
+
+Existem plataformas que fazem tudo visualmente:
+- Wix
+- Squarespace
+- Weebly
+- WordPress com Elementor (grátis)
+- Carrd
+
+---
+
+## MÓDULO 2: PLANEJAMENTO
+
+### Aula 2.1: 5 Passos Para Planejar
+
+1. **Objetivo** - O que seu site vai fazer?
+2. **Público** - Quem vai visitar?
+3. **Konteúdo** - O que vai ter?
+4. **Design** - Como vai parecer?
+5. **Estratégia** - Como vai gerar leads/vendas?
+
+### Aula 2.2: Escolhendo a Plataforma Certa
+
+| Plataforma | Preço | Facilidade | Ideal Para |
+|-----------|-------|-----------|-----------|
+| Carrd | R$19/ano | ⭐⭐⭐⭐⭐ | Landing page |
+| Wix | R$200+/ano | ⭐⭐⭐⭐ | Blog + venda |
+| WordPress | R$130+/ano | ⭐⭐⭐ | Tudo |
+| Gabriel Academy | Variável | ⭐⭐⭐⭐ | Cursos |
+
+**Para começar, recomendo: Carrd ou Wix**
+
+---
+
+## MÓDULO 3: PASSO A PASSO NO CARRD (MAIS FÁCIL)
+
+### Aula 3.1: Criando Seu Site em 30 Minutos
+
+**Passo 1: Crie uma conta**
+- Acesse carrd.co
+- Clique "Start Building"
+- Escolha plan "Free"
+
+**Passo 2: Escolha um template**
+- Resume (Currículo)
+- Portfolio (Portfólio)
+- Product (Produto único)
+- Agency (Agência)
+
+**Passo 3: Customize**
+- Clique em cada elemento
+- Mude texto/imagens/cores
+- Simples como arrastar blocos
+
+**Passo 4: Adicione seções**
+- Sobre você
+- O que você oferece
+- Portfólio/trabalhos
+- Contato/CTA
+
+### Aula 3.2: Essas 4 Seções Que Toda Site Precisa
+
+**1. HERO** (Topo)
+```
+Grande título: "Em um minuto, esse será seu site"
+Subtítulo: "Não precisa saber programar"
+Botão: "Ver exemplo"
+```
+
+**2. SOBRE**
+```
+Sua história em 3-4 frases
+1 foto sua
+```
+
+**3. OFERTAS**
+```
+Meu Serviço #1
+├─ Descrição
+├─ Preço
+└─ Botão "Contratar"
+
+Meu Serviço #2
+├─ Descrição
+├─ Preço
+└─ Botão "Contratar"
+```
+
+**4. CONTATO**
+```
+Email
+WhatsApp
+Formulário
+```
+
+### Aula 3.3: Escolhendo Domínio e Publicando
+
+**Opção 1: Domínio Grátis**
+- seu-site.carrd.co (grátis)
+- Funciona, mas menos profissional
+
+**Opção 2: Domínio Próprio**
+- seu-nome.com (R$20-50/ano)
+- Registre em: Hostinger, GoDaddy, Namecheap
+- Aponte para Carrd no painel
+
+**Publicar:**
+- Clique "Publish"
+- Pronto! Seu site está no ar
+
+---
+
+## MÓDULO 4: PASSO A PASSO NO WIX
+
+### Aula 4.1: Criando no Wix
+
+**Passo 1: Crie conta**
+- wix.com
+- Email e senha
+
+**Passo 2: Escolha template**
+- Business
+- Services
+- Portfolio
+- Ecommerce
+
+**Passo 3: Customize**
+- Clique em elementos
+- Mude texto/imagens
+- Adicione páginas
+
+**Passo 4: Seções importantes**
+- Home (Com hero + sobre + CTA)
+- Sobre
+- Serviços (ou produtos)
+- Blog (opcional)
+- Contato
+
+### Aula 4.2: Adicionando Funcionalidades
+
+- **Formulário de contato** - Ferramentas → Forms
+- **Galeria de fotos** - Adicionar → Galeria
+- **Blog** - Adicionar → Blog
+- **Shop (vendas)** - Apps → Wix Stores
+- **Agendamento** - Apps → Calendar
+
+---
+
+## MÓDULO 5: DESIGN BÁSICO
+
+### Aula 5.1: 5 Regras de Design Simples
+
+1. **Consistência de cores**
+   - Escolha 2-3 cores
+   - Use sempre as mesmas
+
+2. **Tipografia clara**
+   - Máximo 2 fontes
+   - Tamanho legível
+
+3. **Espaçamento**
+   - Não aglome conteúdo
+   - Deixe respiro entre seções
+
+4. **Imagens de qualidade**
+   - Use: Unsplash, Pexels, Pixabay (grátis)
+   - Tamanho mínimo 1200px largura
+
+5. **Móvel first**
+   - Seu site deve funcionar no celular
+   - 80% dos acessos são mobile
+
+### Aula 5.2: Cores Que Funcionam
+
+**Cores neutras (Base):**
+- Branco (#FFFFFF)
+- Cinza escuro (#333333)
+- Preto (#000000)
+
+**Cores destaque (CTA):**
+- Azul (#0066FF)
+- Verde (#00AA00)
+- Laranja (#FF6B35)
+- Roxo (#6366F1)
+
+---
+
+## MÓDULO 6: CONTEÚDO QUE CONVERTE
+
+### Aula 6.1: Escrevendo Para Converter
+
+**Headlines que funcionam:**
+- ❌ "Bem-vindo"
+- ✅ "Ganhe Sua Primeira Renda Online em 20 Dias"
+
+**Abra forte:**
+"87% dos empreendedores fracassam porque..."
+
+**Mostre benefício:**
+"Você vai conseguir: ✓ Primeira venda ✓ Sistema escalável ✓ Segurança"
+
+**Feche com CTA:**
+"Comece agora gratuitamente"
+
+### Aula 6.2: Estrutura De Uma Boa Página
+
+```
+1. HERO (impactante)
+   └─ Título + Subtítulo + CTA
+
+2. PROBLEMA (validação)
+   └─ "Muita gente tem esse problema..."
+
+3. SOLUÇÃO (sua oferta)
+   └─ O que você oferece
+
+4. PROVA (depoimentos/números)
+   └─ "X clientes satisfeitos"
+
+5. CTA FINAL (última chance)
+   └─ "Comece agora"
+```
+
+---
+
+## MÓDULO 7: OTIMIZAÇÃO & PUBLICAÇÃO
+
+### Aula 7.1: Antes de Publicar
+
+- [ ] Testar no celular (responsivo?)
+- [ ] Todos links funcionam?
+- [ ] Imagens carregam rápido?
+- [ ] Ortografia/gramática OK?
+- [ ] CTA (botões) visível?
+- [ ] Contato facilmente acessível?
+
+### Aula 7.2: Publicar e Divulgar
+
+**Publicar:**
+1. Escolha domínio
+2. Clique "Publicar"
+3. Site está no ar!
+
+**Divulgar:**
+- WhatsApp: "Olha meu novo site: [link]"
+- Redes sociais: "Novo site online! [link]"
+- Email: Se tem lista
+- Google: Submeta URL no Google Search Console
+
+---
+
+## MÓDULO 8: MANTENDO SEU SITE
+
+### Aula 8.1: Tarefas Regulares
+
+- [ ] Atualizar conteúdo (1x mês)
+- [ ] Responder formulários
+- [ ] Adicionar depoimentos
+- [ ] Verificar links quebrados
+- [ ] Atualizar preços/ofertas
+
+### Aula 8.2: Melhorando Com Tempo
+
+Mês 1:
+- Site básico funcionando
+
+Mês 2:
+- Adicione blog
+- Comece a escrever artigos
+
+Mês 3:
+- Integre whatsapp
+- Comece a coletar leads
+
+Mês 4+:
+- Anuncie no Google
+- Automatizações com email
+
+---
+
+## TEMPLATES & RECURSOS
+
+### Template: Descrição de Serviço
+
+```
+[Seu Serviço]
+
+Descrição curta: 1 frase
+
+Detalhes:
+✓ Ponto 1
+✓ Ponto 2
+✓ Ponto 3
+
+Preço: R$ XXX
+Tempo entrega: X dias
+
+[Botão: Contratar]
+```
+
+### Imagens Grátis Para Usar
+
+- unsplash.com - Fotos reais
+- pexels.com - Fotos grátis
+- pixabay.com - Fotos + ilustrações
+- flaticon.com - Ícones
+
+---
+
+## CHECKLIST FINAL
+
+- [ ] Escolhi plataforma (Carrd ou Wix)
+- [ ] Criei conta e escolhi template
+- [ ] Preenchi as 4 seções básicas
+- [ ] Escolhi domínio
+- [ ] Testei no móvel
+- [ ] Publiquei
+- [ ] Compartilhei com 10 pessoas
+- [ ] Comecei a receber leads
+
+---
+
+**Parabéns! Seu primeiro site está online!** 🎉

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Downloads - Gabriel Academy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .downloads-container { max-width:900px; margin:40px auto; padding:20px; }
+        .pdf-item { display:flex; justify-content:space-between; align-items:center; padding:12px; border-bottom:1px solid #eee; }
+        .pdf-title { font-weight:600; }
+        #pdfStatus { margin-top:12px; color:#111; }
+    </style>
+    <!-- html2pdf bundle (CDN) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Header simples (consistente com site) -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="logo"><h1>Gabriel Academy</h1></div>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Cursos</a></li>
+                        <li><a href="downloads.html" class="active">Downloads</a></li>
+                        <li><a href="GUIA.html">Guia</a></li>
+                        <li><a href="admin.html">Admin</a></li>
+                        <li><a href="cart.html">Carrinho</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="downloads-container">
+        <h2>Downloads — Gerar PDFs dos Cursos</h2>
+        <p>Clique em "Gerar PDF" para baixar uma versão em PDF do curso. O arquivo é gerado no seu navegador (sem servidores).</p>
+
+        <div id="pdfList"></div>
+        <div id="pdfStatus"></div>
+
+        <hr>
+        <p><strong>Observação:</strong> O processo funciona melhor se abrir o site via Live Server ou hospedado (Netlify/Vercel).</p>
+    </main>
+
+    <script src="js/pdfGenerator.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function(){
+            if (typeof initDownloadsPage === 'function') initDownloadsPage();
+        });
+    </script>
+</body>
+</html>
